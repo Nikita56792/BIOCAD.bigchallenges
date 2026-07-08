@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.DS_Store
+uploads/
+results/gui_jobs/
+results/cli_run_*/
+.vscode/
+.idea/
+*.log
