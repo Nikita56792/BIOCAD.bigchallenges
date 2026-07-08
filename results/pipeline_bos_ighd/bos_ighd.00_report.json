@@ -1,0 +1,39 @@
+{
+  "input": {
+    "type": "fasta",
+    "path": "EDU/data/IMGT_V-QUEST_reference_directory/Bos_taurus/IG/IGHD.fasta"
+  },
+  "parameters": {
+    "alphabet": "dna",
+    "dedup": true,
+    "translate": false,
+    "frame": 0,
+    "mafft_mode": "globalpair",
+    "gap_policy": "count",
+    "normalize_distances": false,
+    "filters": [],
+    "limit": null
+  },
+  "stats": {
+    "input_records": 23,
+    "kept_records": 23,
+    "dropped_empty": 0,
+    "dropped_invalid": 0,
+    "deduplicated_records": 14,
+    "aligned_records": 14,
+    "aligned_length": 225,
+    "mst_edges": 13,
+    "mst_total_distance": 330.0
+  },
+  "outputs": {
+    "cleaned_fasta": "EDU/results/pipeline_bos_ighd/bos_ighd.01_cleaned.fasta",
+    "records_tsv": "EDU/results/pipeline_bos_ighd/bos_ighd.01_records.tsv",
+    "aligned_fasta": "EDU/results/pipeline_bos_ighd/bos_ighd.02_aligned.fasta",
+    "mst_tsv": "EDU/results/pipeline_bos_ighd/bos_ighd.03_mst.tsv",
+    "nodes_tsv": "EDU/results/pipeline_bos_ighd/bos_ighd.03_nodes.tsv",
+    "distance_matrix_tsv": "EDU/results/pipeline_bos_ighd/bos_ighd.03_distance_matrix.tsv",
+    "mst_png": "EDU/results/pipeline_bos_ighd/bos_ighd.04_mst.png",
+    "distance_heatmap_png": "EDU/results/pipeline_bos_ighd/bos_ighd.04_distance_heatmap.png",
+    "report_json": "EDU/results/pipeline_bos_ighd/bos_ighd.00_report.json"
+  }
+}
