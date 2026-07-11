@@ -1,0 +1,377 @@
+IQ-TREE version 3.1.2 for Linux x86 64-bit built May 17 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    WIN-LH3UBUOBH0R (AVX2, FMA3, 7 GB RAM)
+Command: iqtree -s /mnt/c/Users/user/workspace/py/sirius_BioCad/part_3/IGHV5-51_03_IGHJ3_02_aligned.fasta -m MFP -B 1000 -alrt 1000 -T AUTO --prefix trees/IGHV5-51_03_IGHJ3_02_aligned/IGHV5-51_03_IGHJ3_02_aligned -redo
+Seed:    16520 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Jul 11 10:41:46 2026
+Kernel:  AVX+FMA - auto-detect threads (16 CPU cores detected)
+
+Reading alignment file /mnt/c/Users/user/workspace/py/sirius_BioCad/part_3/IGHV5-51_03_IGHJ3_02_aligned.fasta ... Fasta format detected
+Reading fasta file: done in 0.00190496 secs using 6.142% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.000445127 secs using 1398% CPU
+Alignment has 5 sequences with 376 columns, 60 distinct patterns
+9 parsimony-informative, 60 singleton sites, 307 constant sites
+                             Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 4.88758e-05 secs using 1195% CPU
+   1  CCTCTGAGTCTCAACA-1_contig_1    3.99%    passed     99.52%
+   2  CAGATCAAGGGAGTAA-1_contig_1    3.19%    passed     99.12%
+   3  ATAACGCGTACCGCTG-1_contig_1    5.32%    passed     93.03%
+   4  GTGCATACAAGCCGCT-1_contig_1    3.99%    passed     96.60%
+   5  CTTCTCTCATTTCAGG-1_contig_1    0.00%    passed     99.41%
+****  TOTAL                          3.30%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+Checking for duplicate sequences: done in 6.8903e-05 secs using 885.3% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.001 seconds
+Measuring multi-threading efficiency up to 16 CPU cores
+Increase to 10 rounds for branch lengths
+69300 trees examined
+Threads: 1 / Time: 16.000 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -934
+Threads: 2 / Time: 19.143 sec / Speedup: 0.836 / Efficiency: 42% / LogL: -934
+Determining AUTO threadcount: done in 35.1454 secs using 162.7% CPU
+BEST NUMBER OF THREADS: 1
+
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -918.219
+Optimal log-likelihood: -918.216
+Rate parameters:  A-C: 6.17313  A-G: 24.66127  A-T: 8.50485  C-G: 11.90211  C-T: 24.19095  G-T: 1.00000
+Base frequencies:  A: 0.224  C: 0.261  G: 0.300  T: 0.214
+Proportion of invariable sites: 0.405
+Gamma shape alpha: 1.126
+Parameters optimization took 1 rounds (0.003 sec)
+Time for fast ML tree search: 0.015 seconds
+
+NOTE: ModelFinder requires 0 MB RAM!
+ModelFinder will test up to 968 DNA models (sample size: 376 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  JC            943.398      7   1900.797     1901.101     1928.304
+  2  JC+I          938.713      8   1893.425     1893.818     1924.862
+  3  JC+G4         938.427      8   1892.853     1893.245     1924.290
+  4  JC+I+G4       938.428      9   1894.857     1895.348     1930.223
+  5  JC+R2         939.038      9   1896.075     1896.567     1931.441
+  6  JC+R3         938.502      11  1899.003     1899.728     1942.229
+ 14  JC+I+R2       938.654      10  1897.309     1897.912     1936.605
+ 15  JC+I+R3       938.546      12  1901.093     1901.952     1948.248
+ 23  JC            943.398      7   1900.797     1901.101     1928.304
+ 24  JC+I          938.713      8   1893.425     1893.818     1924.862
+ 25  JC+G4         938.427      8   1892.853     1893.245     1924.290
+ 26  JC+I+G4       938.428      9   1894.857     1895.348     1930.223
+ 27  JC+R2         939.038      9   1896.075     1896.567     1931.441
+ 45  F81           943.398      7   1900.797     1901.101     1928.304
+ 46  F81+I         938.713      8   1893.425     1893.817     1924.862
+ 47  F81+G4        938.426      8   1892.853     1893.245     1924.290
+ 48  F81+I+G4      938.428      9   1894.855     1895.347     1930.222
+ 49  F81+R2        938.898      9   1895.797     1896.288     1931.163
+ 67  F81+F         939.691      10  1899.382     1899.984     1938.678
+ 68  F81+F+I       934.951      11  1891.902     1892.628     1935.128
+ 69  F81+F+G4      934.675      11  1891.350     1892.075     1934.575
+ 70  F81+F+I+G4    934.673      12  1893.347     1894.206     1940.502
+ 71  F81+F+R2      935.100      12  1894.200     1895.059     1941.355
+ 89  K2P           931.803      8   1879.606     1879.999     1911.043
+ 90  K2P+I         926.541      9   1871.082     1871.573     1906.448
+ 91  K2P+G4        926.182      9   1870.365     1870.857     1905.731
+ 92  K2P+I+G4      926.145      10  1872.291     1872.894     1911.587
+ 93  K2P+R2        926.601      10  1873.201     1873.804     1912.497
+111  K2P           931.803      8   1879.606     1879.999     1911.043
+112  K2P+I         926.541      9   1871.082     1871.573     1906.448
+113  K2P+G4        926.182      9   1870.365     1870.857     1905.731
+114  K2P+I+G4      926.145      10  1872.291     1872.894     1911.587
+115  K2P+R2        926.601      10  1873.201     1873.804     1912.497
+133  HKY           931.803      8   1879.606     1879.999     1911.043
+134  HKY+I         926.541      9   1871.082     1871.573     1906.448
+135  HKY+G4        926.182      9   1870.365     1870.857     1905.731
+136  HKY+I+G4      926.145      10  1872.290     1872.893     1911.586
+137  HKY+R2        926.575      10  1873.150     1873.753     1912.446
+155  HKY+F         927.851      11  1877.702     1878.427     1920.927
+156  HKY+F+I       922.466      12  1868.932     1869.791     1916.087
+157  HKY+F+G4      922.147      12  1868.294     1869.154     1915.449
+158  HKY+F+I+G4    922.111      13  1870.222     1871.228     1921.307
+159  HKY+F+R2      922.517      13  1871.035     1872.040     1922.119
+177  TNe           931.706      9   1881.412     1881.904     1916.779
+178  TNe+I         926.440      10  1872.881     1873.484     1912.177
+179  TNe+G4        926.100      10  1872.200     1872.803     1911.496
+180  TNe+I+G4      926.068      11  1874.136     1874.862     1917.362
+181  TNe+R2        926.452      11  1874.904     1875.629     1918.129
+199  TNe           931.706      9   1881.412     1881.904     1916.779
+200  TNe+I         926.440      10  1872.881     1873.484     1912.177
+201  TNe+G4        926.100      10  1872.200     1872.803     1911.496
+202  TNe+I+G4      926.068      11  1874.136     1874.862     1917.362
+203  TNe+R2        926.452      11  1874.904     1875.629     1918.129
+221  TN            931.706      9   1881.412     1881.904     1916.779
+222  TN+I          926.440      10  1872.881     1873.483     1912.177
+223  TN+G4         926.100      10  1872.200     1872.802     1911.496
+224  TN+I+G4       926.068      11  1874.136     1874.861     1917.362
+225  TN+R2         926.438      11  1874.876     1875.601     1918.101
+243  TN+F          927.840      12  1879.680     1880.539     1926.835
+244  TN+F+I        922.459      13  1870.919     1871.924     1922.003
+245  TN+F+G4       922.144      13  1870.289     1871.294     1921.373
+246  TN+F+I+G4     922.109      14  1872.219     1873.382     1927.233
+247  TN+F+R2       922.488      14  1872.976     1874.140     1927.990
+265  K3P           929.747      9   1877.494     1877.986     1912.860
+266  K3P+I         923.704      10  1867.408     1868.011     1906.704
+267  K3P+G4        923.482      10  1866.965     1867.568     1906.261
+268  K3P+I+G4      923.439      11  1868.879     1869.604     1912.104
+269  K3P+R2        923.804      11  1869.607     1870.333     1912.833
+287  K3P           929.747      9   1877.494     1877.986     1912.860
+288  K3P+I         923.704      10  1867.408     1868.011     1906.704
+289  K3P+G4        923.482      10  1866.965     1867.568     1906.261
+290  K3P+I+G4      923.439      11  1868.879     1869.604     1912.104
+291  K3P+R2        923.804      11  1869.607     1870.333     1912.833
+309  K3Pu          929.747      9   1877.494     1877.985     1912.860
+310  K3Pu+I        923.704      10  1867.409     1868.011     1906.704
+311  K3Pu+G4       923.480      10  1866.961     1867.563     1906.257
+312  K3Pu+I+G4     923.438      11  1868.876     1869.601     1912.102
+313  K3Pu+R2       923.768      11  1869.535     1870.260     1912.760
+331  K3Pu+F        926.019      12  1876.038     1876.897     1923.193
+332  K3Pu+F+I      919.964      13  1865.927     1866.933     1917.012
+333  K3Pu+F+G4     919.766      13  1865.532     1866.538     1916.617
+334  K3Pu+F+I+G4   919.726      14  1867.452     1868.615     1922.466
+335  K3Pu+F+R2     920.006      14  1868.013     1869.176     1923.027
+353  TPM2          931.801      9   1881.602     1882.094     1916.969
+354  TPM2+I        926.503      10  1873.005     1873.608     1912.301
+355  TPM2+G4       926.130      10  1872.260     1872.862     1911.556
+356  TPM2+I+G4     926.086      11  1874.172     1874.897     1917.397
+357  TPM2+R2       926.522      11  1875.044     1875.769     1918.269
+375  TPM2          931.801      9   1881.602     1882.094     1916.969
+376  TPM2+I        926.503      10  1873.005     1873.608     1912.301
+377  TPM2+G4       926.130      10  1872.260     1872.862     1911.556
+378  TPM2+I+G4     926.086      11  1874.172     1874.897     1917.397
+379  TPM2+R2       926.522      11  1875.044     1875.769     1918.269
+397  TPM2u         931.801      9   1881.602     1882.094     1916.969
+398  TPM2u+I       926.503      10  1873.005     1873.608     1912.301
+399  TPM2u+G4      926.130      10  1872.260     1872.862     1911.555
+400  TPM2u+I+G4    926.086      11  1874.171     1874.897     1917.397
+401  TPM2u+R2      926.504      11  1875.008     1875.733     1918.233
+419  TPM2u+F       927.787      12  1879.573     1880.433     1926.728
+420  TPM2u+F+I     922.445      13  1870.891     1871.896     1921.975
+421  TPM2u+F+G4    922.135      13  1870.270     1871.275     1921.354
+422  TPM2u+F+I+G4  922.101      14  1872.201     1873.365     1927.216
+423  TPM2u+F+R2    922.443      14  1872.885     1874.049     1927.899
+441  TPM3          929.424      9   1876.849     1877.340     1912.215
+442  TPM3+I        924.334      10  1868.668     1869.271     1907.964
+443  TPM3+G4       923.908      10  1867.815     1868.418     1907.111
+444  TPM3+I+G4     923.882      11  1869.764     1870.489     1912.990
+445  TPM3+R2       924.303      11  1870.606     1871.331     1913.831
+463  TPM3          929.424      9   1876.849     1877.340     1912.215
+464  TPM3+I        924.334      10  1868.668     1869.271     1907.964
+465  TPM3+G4       923.908      10  1867.815     1868.418     1907.111
+466  TPM3+I+G4     923.882      11  1869.764     1870.489     1912.990
+467  TPM3+R2       924.303      11  1870.606     1871.331     1913.831
+485  TPM3u         929.424      9   1876.849     1877.340     1912.215
+486  TPM3u+I       924.335      10  1868.669     1869.272     1907.965
+487  TPM3u+G4      923.908      10  1867.815     1868.418     1907.111
+488  TPM3u+I+G4    923.882      11  1869.764     1870.489     1912.989
+489  TPM3u+R2      924.294      11  1870.588     1871.313     1913.813
+507  TPM3u+F       926.062      12  1876.124     1876.983     1923.279
+508  TPM3u+F+I     920.909      13  1867.819     1868.824     1918.903
+509  TPM3u+F+G4    920.540      13  1867.080     1868.086     1918.165
+510  TPM3u+F+I+G4  920.517      14  1869.035     1870.198     1924.049
+511  TPM3u+F+R2    920.877      14  1869.753     1870.916     1924.767
+529  TIMe          929.648      10  1879.297     1879.900     1918.593
+530  TIMe+I        923.596      11  1869.192     1869.917     1912.417
+531  TIMe+G4       923.400      11  1868.800     1869.526     1912.026
+532  TIMe+I+G4     923.367      12  1870.733     1871.593     1917.888
+533  TIMe+R2       923.688      12  1871.376     1872.236     1918.531
+551  TIMe          929.648      10  1879.297     1879.900     1918.593
+552  TIMe+I        923.596      11  1869.192     1869.917     1912.417
+553  TIMe+G4       923.400      11  1868.800     1869.526     1912.026
+554  TIMe+I+G4     923.367      12  1870.733     1871.593     1917.888
+555  TIMe+R2       923.688      12  1871.376     1872.236     1918.531
+573  TIM           929.648      10  1879.297     1879.899     1918.593
+574  TIM+I         923.595      11  1869.190     1869.916     1912.416
+575  TIM+G4        923.400      11  1868.799     1869.525     1912.025
+576  TIM+I+G4      923.366      12  1870.732     1871.592     1917.887
+577  TIM+R2        923.657      12  1871.314     1872.173     1918.469
+595  TIM+F         926.007      13  1878.015     1879.021     1929.100
+596  TIM+F+I       919.952      14  1867.904     1869.067     1922.918
+597  TIM+F+G4      919.761      14  1867.522     1868.685     1922.536
+598  TIM+F+I+G4    919.723      15  1869.445     1870.779     1928.389
+599  TIM+F+R2      919.977      15  1869.955     1871.288     1928.899
+617  TIM2e         931.704      10  1883.408     1884.011     1922.704
+618  TIM2e+I       926.399      11  1874.798     1875.523     1918.023
+619  TIM2e+G4      926.045      11  1874.090     1874.815     1917.316
+620  TIM2e+I+G4    926.006      12  1876.012     1876.872     1923.167
+621  TIM2e+R2      926.354      12  1876.708     1877.568     1923.863
+639  TIM2e         931.704      10  1883.408     1884.011     1922.704
+640  TIM2e+I       926.399      11  1874.798     1875.523     1918.023
+641  TIM2e+G4      926.045      11  1874.090     1874.815     1917.316
+642  TIM2e+I+G4    926.006      12  1876.012     1876.872     1923.167
+643  TIM2e+R2      926.354      12  1876.708     1877.568     1923.863
+661  TIM2          931.704      10  1883.408     1884.011     1922.704
+662  TIM2+I        926.399      11  1874.798     1875.523     1918.023
+663  TIM2+G4       926.044      11  1874.088     1874.813     1917.313
+664  TIM2+I+G4     926.005      12  1876.010     1876.870     1923.165
+665  TIM2+R2       926.352      12  1876.704     1877.563     1923.859
+683  TIM2+F        927.776      13  1881.552     1882.557     1932.636
+684  TIM2+F+I      922.439      14  1872.877     1874.041     1927.892
+685  TIM2+F+G4     922.132      14  1872.264     1873.428     1927.279
+686  TIM2+F+I+G4   922.099      15  1874.199     1875.532     1933.142
+687  TIM2+F+R2     922.425      15  1874.851     1876.184     1933.795
+705  TIM3e         929.330      10  1878.660     1879.263     1917.956
+706  TIM3e+I       924.241      11  1870.482     1871.207     1913.707
+707  TIM3e+G4      923.837      11  1869.674     1870.399     1912.899
+708  TIM3e+I+G4    923.817      12  1871.633     1872.493     1918.788
+709  TIM3e+R2      924.188      12  1872.377     1873.236     1919.532
+727  TIM3e         929.330      10  1878.660     1879.263     1917.956
+728  TIM3e+I       924.241      11  1870.482     1871.207     1913.707
+729  TIM3e+G4      923.837      11  1869.674     1870.399     1912.899
+730  TIM3e+I+G4    923.817      12  1871.633     1872.493     1918.788
+731  TIM3e+R2      924.188      12  1872.377     1873.236     1919.532
+749  TIM3          929.330      10  1878.660     1879.263     1917.956
+750  TIM3+I        924.241      11  1870.481     1871.207     1913.707
+751  TIM3+G4       923.837      11  1869.674     1870.399     1912.899
+752  TIM3+I+G4     923.816      12  1871.632     1872.491     1918.787
+753  TIM3+R2       924.184      12  1872.369     1873.228     1919.524
+771  TIM3+F        926.053      13  1878.105     1879.111     1929.190
+772  TIM3+F+I      920.901      14  1869.803     1870.966     1924.817
+773  TIM3+F+G4     920.537      14  1869.075     1870.238     1924.089
+774  TIM3+F+I+G4   920.515      15  1871.031     1872.364     1929.975
+775  TIM3+F+R2     920.863      15  1871.725     1873.058     1930.669
+793  TVMe          927.532      11  1877.065     1877.790     1920.290
+794  TVMe+I        921.664      12  1867.329     1868.188     1914.484
+795  TVMe+G4       921.402      12  1866.803     1867.663     1913.958
+796  TVMe+I+G4     921.367      13  1868.735     1869.740     1919.819
+797  TVMe+R2       921.706      13  1869.413     1870.418     1920.497
+815  TVMe          927.532      11  1877.065     1877.790     1920.290
+816  TVMe+I        921.664      12  1867.329     1868.188     1914.484
+817  TVMe+G4       921.402      12  1866.803     1867.663     1913.958
+818  TVMe+I+G4     921.367      13  1868.735     1869.740     1919.819
+819  TVMe+R2       921.706      13  1869.413     1870.418     1920.497
+837  TVM           927.532      11  1877.064     1877.789     1920.290
+838  TVM+I         921.664      12  1867.329     1868.188     1914.484
+839  TVM+G4        921.400      12  1866.799     1867.659     1913.954
+840  TVM+I+G4      921.364      13  1868.728     1869.734     1919.813
+841  TVM+R2        921.682      13  1869.364     1870.370     1920.449
+859  TVM+F         924.223      14  1876.446     1877.609     1931.460
+860  TVM+F+I       918.438      15  1866.876     1868.210     1925.820
+861  TVM+F+G4      918.239      15  1866.477     1867.810     1925.421
+862  TVM+F+I+G4    918.216      16  1868.433     1869.948     1931.306
+863  TVM+F+R2      918.455      16  1868.909     1870.425     1931.783
+881  SYM           927.436      12  1878.872     1879.732     1926.027
+882  SYM+I         921.564      13  1869.127     1870.133     1920.212
+883  SYM+G4        921.324      13  1868.649     1869.654     1919.734
+884  SYM+I+G4      921.296      14  1870.592     1871.755     1925.606
+885  SYM+R2        921.556      14  1871.111     1872.275     1926.126
+903  SYM           927.436      12  1878.872     1879.732     1926.027
+904  SYM+I         921.564      13  1869.127     1870.133     1920.212
+905  SYM+G4        921.324      13  1868.649     1869.654     1919.734
+906  SYM+I+G4      921.296      14  1870.592     1871.755     1925.606
+907  SYM+R2        921.556      14  1871.111     1872.275     1926.126
+925  GTR           927.436      12  1878.872     1879.732     1926.027
+926  GTR+I         921.564      13  1869.127     1870.133     1920.212
+927  GTR+G4        921.324      13  1868.649     1869.654     1919.734
+928  GTR+I+G4      921.296      14  1870.591     1871.755     1925.606
+929  GTR+R2        921.546      14  1871.092     1872.255     1926.106
+947  GTR+F         924.213      15  1878.426     1879.760     1937.370
+948  GTR+F+I       918.431      16  1868.861     1870.376     1931.735
+949  GTR+F+G4      918.235      16  1868.470     1869.985     1931.343
+950  GTR+F+I+G4    918.215      17  1870.429     1872.138     1937.232
+951  GTR+F+R2      918.442      17  1870.883     1872.593     1937.686
+Akaike Information Criterion:           K3Pu+F+G4
+Corrected Akaike Information Criterion: K3Pu+F+G4
+Bayesian Information Criterion:         HKY+G4
+Best-fit model: HKY+G4 chosen according to BIC
+
+All model information printed to trees/IGHV5-51_03_IGHJ3_02_aligned/IGHV5-51_03_IGHJ3_02_aligned.model.gz
+CPU time for ModelFinder: 58.457 seconds (0h:0m:58s)
+Wall-clock time for ModelFinder: 35.531 seconds (0h:0m:35s)
+Generating 1000 samples for ultrafast bootstrap (seed: 16520)...
+
+NOTE: 0 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -922.203
+Optimal log-likelihood: -922.147
+Rate parameters:  A-C: 1.00000  A-G: 3.39387  A-T: 1.00000  C-G: 1.00000  C-T: 3.39387  G-T: 1.00000
+Base frequencies:  A: 0.224  C: 0.261  G: 0.300  T: 0.214
+Gamma shape alpha: 0.357
+Parameters optimization took 1 rounds (0.005 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.000243902 secs using 98.81% CPU
+Computing ML distances took 0.001898 sec (of wall-clock time) 0.000527 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 6.10352e-05 secs using 98.3% CPU
+Constructing RapidNJ tree: done in 3.00407e-05 secs using 96.54% CPU
+Computing RapidNJ tree took 0.001494 sec (of wall-clock time) 0.000386 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -922.147
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 99 parsimony trees... 0.014 second
+Computing log-likelihood of 4 initial trees ... 0.001 seconds
+Current best score: -922.147
+
+Do NNI search on 5 best initial trees
+Finish initializing candidate tree set (5)
+Current best tree score: -922.147 / CPU time: 0.034
+Number of iterations: 5
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+UPDATE BEST LOG-LIKELIHOOD: -922.147
+Iteration 10 / LogL: -922.150 / Time: 0h:0m:35s
+UPDATE BEST LOG-LIKELIHOOD: -922.147
+Iteration 20 / LogL: -922.151 / Time: 0h:0m:35s
+UPDATE BEST LOG-LIKELIHOOD: -922.147
+Iteration 30 / LogL: -922.152 / Time: 0h:0m:35s (0h:0m:0s left)
+Iteration 40 / LogL: -922.152 / Time: 0h:0m:35s (0h:0m:0s left)
+Iteration 50 / LogL: -922.150 / Time: 0h:0m:35s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -926.186
+Iteration 60 / LogL: -922.152 / Time: 0h:0m:35s (0h:0m:0s left)
+Iteration 70 / LogL: -923.107 / Time: 0h:0m:36s (0h:0m:0s left)
+Iteration 80 / LogL: -922.147 / Time: 0h:0m:36s (0h:0m:0s left)
+Iteration 90 / LogL: -922.149 / Time: 0h:0m:36s (0h:0m:0s left)
+Iteration 100 / LogL: -922.152 / Time: 0h:0m:36s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -926.743
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.999
+TREE SEARCH COMPLETED AFTER 101 ITERATIONS / Time: 0h:0m:36s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -922.147
+Optimal log-likelihood: -922.147
+Rate parameters:  A-C: 1.00000  A-G: 3.36156  A-T: 1.00000  C-G: 1.00000  C-T: 3.36156  G-T: 1.00000
+Base frequencies:  A: 0.224  C: 0.261  G: 0.300  T: 0.214
+Gamma shape alpha: 0.360
+Parameters optimization took 1 rounds (0.007 sec)
+BEST SCORE FOUND : -922.147
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.024 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file trees/IGHV5-51_03_IGHJ3_02_aligned/IGHV5-51_03_IGHJ3_02_aligned.splits.nex
+Total tree length: 0.272
+
+Total number of iterations: 101
+CPU time used for tree search: 0.474 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.416 sec (0h:0m:0s)
+Total CPU time used: 59.075 sec (0h:0m:59s)
+Total wall-clock time used: 36.251 sec (0h:0m:36s)
+
+Computing bootstrap consensus tree...
+Reading input file trees/IGHV5-51_03_IGHJ3_02_aligned/IGHV5-51_03_IGHJ3_02_aligned.splits.nex...
+5 taxa and 15 splits.
+Consensus tree written to trees/IGHV5-51_03_IGHJ3_02_aligned/IGHV5-51_03_IGHJ3_02_aligned.contree
+Reading input trees file trees/IGHV5-51_03_IGHJ3_02_aligned/IGHV5-51_03_IGHJ3_02_aligned.contree
+Log-likelihood of consensus tree: -922.147
+
+Analysis results written to: 
+  IQ-TREE report:                trees/IGHV5-51_03_IGHJ3_02_aligned/IGHV5-51_03_IGHJ3_02_aligned.iqtree
+  Maximum-likelihood tree:       trees/IGHV5-51_03_IGHJ3_02_aligned/IGHV5-51_03_IGHJ3_02_aligned.treefile
+  Likelihood distances:          trees/IGHV5-51_03_IGHJ3_02_aligned/IGHV5-51_03_IGHJ3_02_aligned.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          trees/IGHV5-51_03_IGHJ3_02_aligned/IGHV5-51_03_IGHJ3_02_aligned.splits.nex
+  Consensus tree:                trees/IGHV5-51_03_IGHJ3_02_aligned/IGHV5-51_03_IGHJ3_02_aligned.contree
+  Screen log file:               trees/IGHV5-51_03_IGHJ3_02_aligned/IGHV5-51_03_IGHJ3_02_aligned.log
+
+Date and Time: Sat Jul 11 10:42:22 2026

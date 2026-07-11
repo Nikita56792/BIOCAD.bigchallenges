@@ -1,0 +1,38 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=6;
+TAXLABELS
+[1] 'AGCGTATGTGGCCCTA-1_contig_3'
+[2] 'GATGAGGAGAGGGCTT-1_contig_3'
+[3] 'CCGGGATGTGTGAAAT-1_contig_1'
+[4] 'AGTGGGAAGCTCCTTC-1_contig_1'
+[5] 'AAGGCAGAGCCGCCTA-1_contig_1'
+[6] 'AAGGAGCCAATAACGA-1_contig_1'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=6 nsplits=17;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 3,
+	100	 5,
+	100	 6,
+	25	 5 6,
+	43	 1 2 4,
+	100	 4,
+	100	 1 2,
+	100	 1,
+	20	 1 2 3,
+	32	 3 6,
+	20	 4 5,
+	23	 3 5,
+	8	 1 2 6,
+	4	 3 4,
+	9	 1 2 5,
+	16	 4 6,
+;
+END; [Splits]
+
