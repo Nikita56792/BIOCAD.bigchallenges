@@ -1,0 +1,563 @@
+IQ-TREE version 3.1.2 for Linux x86 64-bit built May 17 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    WIN-LH3UBUOBH0R (AVX2, FMA3, 7 GB RAM)
+Command: iqtree -s /mnt/c/Users/user/workspace/py/sirius_BioCad/part_3/IGKV1-8_03_IGKJ1_01_aligned.fasta -m MFP -B 1000 -alrt 1000 -T AUTO --prefix trees/IGKV1-8_03_IGKJ1_01_aligned/IGKV1-8_03_IGKJ1_01_aligned -redo
+Seed:    816090 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Jul 11 11:32:30 2026
+Kernel:  AVX+FMA - auto-detect threads (16 CPU cores detected)
+
+Reading alignment file /mnt/c/Users/user/workspace/py/sirius_BioCad/part_3/IGKV1-8_03_IGKJ1_01_aligned.fasta ... Fasta format detected
+Reading fasta file: done in 0.00247884 secs
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.00116706 secs using 2280% CPU
+Alignment has 7 sequences with 322 columns, 14 distinct patterns
+1 parsimony-informative, 11 singleton sites, 310 constant sites
+                             Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.00129604 secs using 1469% CPU
+   1  GCCTCTACACTCTGTC-1_contig_2    0.00%    passed     99.97%
+   2  ATTTCTGTCCCAGGTG-1_contig_1    0.00%    passed     99.73%
+   3  AACTGGTGTTATCGGT-1_contig_1    0.00%    passed     99.56%
+   4  AGCCTAACAATGCCAT-1_contig_1    0.00%    passed     99.97%
+   5  TGCGCAGGTGTGGCTC-1_contig_1    0.00%    passed     99.97%
+   6  GTCTCGTAGGTGGGTT-1_contig_1    0.00%    passed     99.96%
+   7  ACATACGCACATGACT-1_contig_1    0.00%    passed     96.41%
+****  TOTAL                          0.00%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: TGCGCAGGTGTGGCTC-1_contig_1 is identical to AGCCTAACAATGCCAT-1_contig_1 but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.00164104 secs using 1089% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.001 seconds
+Measuring multi-threading efficiency up to 16 CPU cores
+Increase to 10 rounds for branch lengths
+107824 trees examined
+Threads: 1 / Time: 16.000 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -532
+WARNING: 2 threads for alignment length 14 will slow down analysis
+Threads: 2 / Time: 11.337 sec / Speedup: 1.411 / Efficiency: 71% / LogL: -532
+WARNING: 3 threads for alignment length 14 will slow down analysis
+Threads: 3 / Time: 10.656 sec / Speedup: 1.502 / Efficiency: 50% / LogL: -532
+WARNING: 4 threads for alignment length 14 will slow down analysis
+Threads: 4 / Time: 11.362 sec / Speedup: 1.408 / Efficiency: 35% / LogL: -532
+Determining AUTO threadcount: done in 49.3621 secs using 105.5% CPU
+BEST NUMBER OF THREADS: 3
+
+WARNING: 3 threads for alignment length 14 will slow down analysis
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -523.428
+Optimal log-likelihood: -523.428
+Rate parameters:  A-C: 0.78985  A-G: 0.91607  A-T: 1.77682  C-G: 3.55899  C-T: 2.57834  G-T: 1.00000
+Base frequencies:  A: 0.256  C: 0.269  G: 0.232  T: 0.243
+Proportion of invariable sites: 0.481
+Gamma shape alpha: 998.447
+Parameters optimization took 1 rounds (0.005 sec)
+Time for fast ML tree search: 0.010 seconds
+
+NOTE: ModelFinder requires 0 MB RAM!
+ModelFinder will test up to 968 DNA models (sample size: 322 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+WARNING: 3 threads for alignment length 14 will slow down analysis
+  1  JC            525.771      11  1073.543     1074.395     1115.063
+WARNING: 3 threads for alignment length 14 will slow down analysis
+  2  JC+I          525.771      12  1075.543     1076.553     1120.838
+WARNING: 3 threads for alignment length 14 will slow down analysis
+  3  JC+G4         525.772      12  1075.543     1076.553     1120.838
+WARNING: 3 threads for alignment length 14 will slow down analysis
+  4  JC+I+G4       525.904      13  1077.808     1078.990     1126.878
+WARNING: 3 threads for alignment length 14 will slow down analysis
+  5  JC+R2         525.772      13  1077.543     1078.725     1126.612
+WARNING: 3 threads for alignment length 14 will slow down analysis
+  6  JC+R3         525.772      15  1081.543     1083.112     1138.161
+WARNING: 3 threads for alignment length 14 will slow down analysis
+ 14  JC+I+R2       525.904      14  1079.808     1081.176     1132.652
+WARNING: 3 threads for alignment length 14 will slow down analysis
+ 15  JC+I+R3       525.903      16  1083.807     1085.591     1144.200
+WARNING: 3 threads for alignment length 14 will slow down analysis
+ 23  JC            525.771      11  1073.543     1074.395     1115.063
+WARNING: 3 threads for alignment length 14 will slow down analysis
+ 24  JC+I          525.771      12  1075.543     1076.553     1120.838
+WARNING: 3 threads for alignment length 14 will slow down analysis
+ 25  JC+G4         525.772      12  1075.543     1076.553     1120.838
+WARNING: 3 threads for alignment length 14 will slow down analysis
+ 45  F81           525.771      11  1073.543     1074.395     1115.063
+WARNING: 3 threads for alignment length 14 will slow down analysis
+ 46  F81+I         525.771      12  1075.543     1076.553     1120.838
+WARNING: 3 threads for alignment length 14 will slow down analysis
+ 47  F81+G4        525.772      12  1075.543     1076.553     1120.838
+WARNING: 3 threads for alignment length 14 will slow down analysis
+ 67  F81+F         525.130      14  1078.260     1079.628     1131.104
+WARNING: 3 threads for alignment length 14 will slow down analysis
+ 68  F81+F+I       525.130      15  1080.260     1081.829     1136.878
+WARNING: 3 threads for alignment length 14 will slow down analysis
+ 69  F81+F+G4      525.130      15  1080.260     1081.829     1136.879
+WARNING: 3 threads for alignment length 14 will slow down analysis
+ 89  K2P           525.771      12  1075.543     1076.553     1120.838
+WARNING: 3 threads for alignment length 14 will slow down analysis
+ 90  K2P+I         525.771      13  1077.543     1078.725     1126.612
+WARNING: 3 threads for alignment length 14 will slow down analysis
+ 91  K2P+G4        525.772      13  1077.543     1078.725     1126.612
+WARNING: 3 threads for alignment length 14 will slow down analysis
+111  K2P           525.771      12  1075.543     1076.553     1120.838
+WARNING: 3 threads for alignment length 14 will slow down analysis
+112  K2P+I         525.771      13  1077.543     1078.725     1126.612
+WARNING: 3 threads for alignment length 14 will slow down analysis
+113  K2P+G4        525.772      13  1077.543     1078.725     1126.612
+WARNING: 3 threads for alignment length 14 will slow down analysis
+133  HKY           525.771      12  1075.543     1076.553     1120.838
+WARNING: 3 threads for alignment length 14 will slow down analysis
+134  HKY+I         525.771      13  1077.543     1078.725     1126.612
+WARNING: 3 threads for alignment length 14 will slow down analysis
+135  HKY+G4        525.772      13  1077.543     1078.725     1126.612
+WARNING: 3 threads for alignment length 14 will slow down analysis
+155  HKY+F         525.130      15  1080.260     1081.829     1136.878
+WARNING: 3 threads for alignment length 14 will slow down analysis
+156  HKY+F+I       525.130      16  1082.260     1084.044     1142.653
+WARNING: 3 threads for alignment length 14 will slow down analysis
+157  HKY+F+G4      525.130      16  1082.260     1084.044     1142.653
+WARNING: 3 threads for alignment length 14 will slow down analysis
+177  TNe           525.298      13  1076.596     1077.777     1125.665
+WARNING: 3 threads for alignment length 14 will slow down analysis
+178  TNe+I         525.298      14  1078.596     1079.964     1131.439
+WARNING: 3 threads for alignment length 14 will slow down analysis
+179  TNe+G4        525.298      14  1078.596     1079.964     1131.440
+WARNING: 3 threads for alignment length 14 will slow down analysis
+199  TNe           525.298      13  1076.596     1077.777     1125.665
+WARNING: 3 threads for alignment length 14 will slow down analysis
+200  TNe+I         525.298      14  1078.596     1079.964     1131.439
+WARNING: 3 threads for alignment length 14 will slow down analysis
+201  TNe+G4        525.298      14  1078.596     1079.964     1131.440
+WARNING: 3 threads for alignment length 14 will slow down analysis
+221  TN            525.298      13  1076.596     1077.777     1125.665
+WARNING: 3 threads for alignment length 14 will slow down analysis
+222  TN+I          525.298      14  1078.596     1079.964     1131.439
+WARNING: 3 threads for alignment length 14 will slow down analysis
+223  TN+G4         525.298      14  1078.596     1079.964     1131.440
+WARNING: 3 threads for alignment length 14 will slow down analysis
+243  TN+F          524.702      16  1081.403     1083.187     1141.796
+WARNING: 3 threads for alignment length 14 will slow down analysis
+244  TN+F+I        524.702      17  1083.403     1085.417     1147.571
+WARNING: 3 threads for alignment length 14 will slow down analysis
+245  TN+F+G4       524.702      17  1083.404     1085.417     1147.571
+WARNING: 3 threads for alignment length 14 will slow down analysis
+265  K3P           524.727      13  1075.454     1076.635     1124.523
+WARNING: 3 threads for alignment length 14 will slow down analysis
+266  K3P+I         524.727      14  1077.454     1078.822     1130.297
+WARNING: 3 threads for alignment length 14 will slow down analysis
+267  K3P+G4        524.727      14  1077.454     1078.822     1130.298
+WARNING: 3 threads for alignment length 14 will slow down analysis
+287  K3P           524.727      13  1075.454     1076.635     1124.523
+WARNING: 3 threads for alignment length 14 will slow down analysis
+288  K3P+I         524.727      14  1077.454     1078.822     1130.297
+WARNING: 3 threads for alignment length 14 will slow down analysis
+289  K3P+G4        524.727      14  1077.454     1078.822     1130.298
+WARNING: 3 threads for alignment length 14 will slow down analysis
+309  K3Pu          524.727      13  1075.454     1076.635     1124.523
+WARNING: 3 threads for alignment length 14 will slow down analysis
+310  K3Pu+I        524.727      14  1077.453     1078.822     1130.297
+WARNING: 3 threads for alignment length 14 will slow down analysis
+311  K3Pu+G4       524.727      14  1077.454     1078.822     1130.297
+WARNING: 3 threads for alignment length 14 will slow down analysis
+331  K3Pu+F        524.076      16  1080.151     1081.935     1140.544
+WARNING: 3 threads for alignment length 14 will slow down analysis
+332  K3Pu+F+I      524.076      17  1082.151     1084.164     1146.319
+WARNING: 3 threads for alignment length 14 will slow down analysis
+333  K3Pu+F+G4     524.076      17  1082.151     1084.165     1146.319
+WARNING: 3 threads for alignment length 14 will slow down analysis
+353  TPM2          525.466      13  1076.932     1078.114     1126.001
+WARNING: 3 threads for alignment length 14 will slow down analysis
+354  TPM2+I        525.466      14  1078.932     1080.300     1131.776
+WARNING: 3 threads for alignment length 14 will slow down analysis
+355  TPM2+G4       525.466      14  1078.932     1080.300     1131.776
+WARNING: 3 threads for alignment length 14 will slow down analysis
+375  TPM2          525.466      13  1076.932     1078.114     1126.001
+WARNING: 3 threads for alignment length 14 will slow down analysis
+376  TPM2+I        525.466      14  1078.932     1080.300     1131.776
+WARNING: 3 threads for alignment length 14 will slow down analysis
+377  TPM2+G4       525.466      14  1078.932     1080.300     1131.776
+WARNING: 3 threads for alignment length 14 will slow down analysis
+397  TPM2u         525.466      13  1076.932     1078.114     1126.001
+WARNING: 3 threads for alignment length 14 will slow down analysis
+398  TPM2u+I       525.466      14  1078.932     1080.300     1131.776
+WARNING: 3 threads for alignment length 14 will slow down analysis
+399  TPM2u+G4      525.466      14  1078.932     1080.300     1131.776
+WARNING: 3 threads for alignment length 14 will slow down analysis
+419  TPM2u+F       524.766      16  1081.532     1083.315     1141.925
+WARNING: 3 threads for alignment length 14 will slow down analysis
+420  TPM2u+F+I     524.766      17  1083.532     1085.545     1147.699
+WARNING: 3 threads for alignment length 14 will slow down analysis
+421  TPM2u+F+G4    524.766      17  1083.532     1085.545     1147.699
+WARNING: 3 threads for alignment length 14 will slow down analysis
+441  TPM3          525.570      13  1077.140     1078.322     1126.209
+WARNING: 3 threads for alignment length 14 will slow down analysis
+442  TPM3+I        525.570      14  1079.140     1080.508     1131.984
+WARNING: 3 threads for alignment length 14 will slow down analysis
+443  TPM3+G4       525.570      14  1079.140     1080.508     1131.984
+WARNING: 3 threads for alignment length 14 will slow down analysis
+463  TPM3          525.570      13  1077.140     1078.322     1126.209
+WARNING: 3 threads for alignment length 14 will slow down analysis
+464  TPM3+I        525.570      14  1079.140     1080.508     1131.984
+WARNING: 3 threads for alignment length 14 will slow down analysis
+465  TPM3+G4       525.570      14  1079.140     1080.508     1131.984
+WARNING: 3 threads for alignment length 14 will slow down analysis
+485  TPM3u         525.570      13  1077.140     1078.322     1126.209
+WARNING: 3 threads for alignment length 14 will slow down analysis
+486  TPM3u+I       525.570      14  1079.140     1080.508     1131.984
+WARNING: 3 threads for alignment length 14 will slow down analysis
+487  TPM3u+G4      525.570      14  1079.140     1080.508     1131.984
+WARNING: 3 threads for alignment length 14 will slow down analysis
+507  TPM3u+F       524.970      16  1081.940     1083.724     1142.333
+WARNING: 3 threads for alignment length 14 will slow down analysis
+508  TPM3u+F+I     524.970      17  1083.940     1085.953     1148.107
+WARNING: 3 threads for alignment length 14 will slow down analysis
+509  TPM3u+F+G4    524.970      17  1083.940     1085.953     1148.108
+WARNING: 3 threads for alignment length 14 will slow down analysis
+529  TIMe          524.254      14  1076.508     1077.876     1129.352
+WARNING: 3 threads for alignment length 14 will slow down analysis
+530  TIMe+I        524.254      15  1078.508     1080.077     1135.126
+WARNING: 3 threads for alignment length 14 will slow down analysis
+531  TIMe+G4       524.254      15  1078.508     1080.077     1135.126
+WARNING: 3 threads for alignment length 14 will slow down analysis
+551  TIMe          524.254      14  1076.508     1077.876     1129.352
+WARNING: 3 threads for alignment length 14 will slow down analysis
+552  TIMe+I        524.254      15  1078.508     1080.077     1135.126
+WARNING: 3 threads for alignment length 14 will slow down analysis
+553  TIMe+G4       524.254      15  1078.508     1080.077     1135.126
+WARNING: 3 threads for alignment length 14 will slow down analysis
+573  TIM           524.254      14  1076.508     1077.876     1129.352
+WARNING: 3 threads for alignment length 14 will slow down analysis
+574  TIM+I         524.254      15  1078.508     1080.077     1135.126
+WARNING: 3 threads for alignment length 14 will slow down analysis
+575  TIM+G4        524.254      15  1078.508     1080.077     1135.126
+WARNING: 3 threads for alignment length 14 will slow down analysis
+595  TIM+F         523.648      17  1081.296     1083.309     1145.464
+WARNING: 3 threads for alignment length 14 will slow down analysis
+596  TIM+F+I       523.648      18  1083.296     1085.554     1151.238
+WARNING: 3 threads for alignment length 14 will slow down analysis
+597  TIM+F+G4      523.648      18  1083.296     1085.554     1151.238
+WARNING: 3 threads for alignment length 14 will slow down analysis
+617  TIM2e         524.995      14  1077.990     1079.358     1130.834
+WARNING: 3 threads for alignment length 14 will slow down analysis
+618  TIM2e+I       524.995      15  1079.990     1081.559     1136.608
+WARNING: 3 threads for alignment length 14 will slow down analysis
+619  TIM2e+G4      524.995      15  1079.990     1081.559     1136.608
+WARNING: 3 threads for alignment length 14 will slow down analysis
+639  TIM2e         524.995      14  1077.990     1079.358     1130.834
+WARNING: 3 threads for alignment length 14 will slow down analysis
+640  TIM2e+I       524.995      15  1079.990     1081.559     1136.608
+WARNING: 3 threads for alignment length 14 will slow down analysis
+641  TIM2e+G4      524.995      15  1079.990     1081.559     1136.608
+WARNING: 3 threads for alignment length 14 will slow down analysis
+661  TIM2          524.995      14  1077.990     1079.358     1130.834
+WARNING: 3 threads for alignment length 14 will slow down analysis
+662  TIM2+I        524.995      15  1079.990     1081.559     1136.608
+WARNING: 3 threads for alignment length 14 will slow down analysis
+663  TIM2+G4       524.995      15  1079.990     1081.559     1136.608
+WARNING: 3 threads for alignment length 14 will slow down analysis
+683  TIM2+F        524.340      17  1082.680     1084.693     1146.848
+WARNING: 3 threads for alignment length 14 will slow down analysis
+684  TIM2+F+I      524.340      18  1084.680     1086.938     1152.622
+WARNING: 3 threads for alignment length 14 will slow down analysis
+685  TIM2+F+G4     524.340      18  1084.680     1086.938     1152.622
+WARNING: 3 threads for alignment length 14 will slow down analysis
+705  TIM3e         525.096      14  1078.192     1079.560     1131.035
+WARNING: 3 threads for alignment length 14 will slow down analysis
+706  TIM3e+I       525.096      15  1080.191     1081.760     1136.810
+WARNING: 3 threads for alignment length 14 will slow down analysis
+707  TIM3e+G4      525.096      15  1080.192     1081.760     1136.810
+WARNING: 3 threads for alignment length 14 will slow down analysis
+727  TIM3e         525.096      14  1078.192     1079.560     1131.035
+WARNING: 3 threads for alignment length 14 will slow down analysis
+728  TIM3e+I       525.096      15  1080.191     1081.760     1136.810
+WARNING: 3 threads for alignment length 14 will slow down analysis
+729  TIM3e+G4      525.096      15  1080.192     1081.760     1136.810
+WARNING: 3 threads for alignment length 14 will slow down analysis
+749  TIM3          525.096      14  1078.191     1079.560     1131.035
+WARNING: 3 threads for alignment length 14 will slow down analysis
+750  TIM3+I        525.096      15  1080.191     1081.760     1136.810
+WARNING: 3 threads for alignment length 14 will slow down analysis
+751  TIM3+G4       525.096      15  1080.192     1081.760     1136.810
+WARNING: 3 threads for alignment length 14 will slow down analysis
+771  TIM3+F        524.541      17  1083.082     1085.095     1147.249
+WARNING: 3 threads for alignment length 14 will slow down analysis
+772  TIM3+F+I      524.541      18  1085.082     1087.339     1153.024
+WARNING: 3 threads for alignment length 14 will slow down analysis
+773  TIM3+F+G4     524.541      18  1085.082     1087.339     1153.024
+WARNING: 3 threads for alignment length 14 will slow down analysis
+793  TVMe          524.391      15  1078.783     1080.351     1135.401
+WARNING: 3 threads for alignment length 14 will slow down analysis
+794  TVMe+I        524.391      16  1080.783     1082.566     1141.175
+WARNING: 3 threads for alignment length 14 will slow down analysis
+795  TVMe+G4       524.391      16  1080.783     1082.566     1141.175
+WARNING: 3 threads for alignment length 14 will slow down analysis
+815  TVMe          524.391      15  1078.783     1080.351     1135.401
+WARNING: 3 threads for alignment length 14 will slow down analysis
+816  TVMe+I        524.391      16  1080.783     1082.566     1141.175
+WARNING: 3 threads for alignment length 14 will slow down analysis
+817  TVMe+G4       524.391      16  1080.783     1082.566     1141.175
+WARNING: 3 threads for alignment length 14 will slow down analysis
+837  TVM           524.391      15  1078.783     1080.351     1135.401
+WARNING: 3 threads for alignment length 14 will slow down analysis
+838  TVM+I         524.391      16  1080.782     1082.566     1141.175
+WARNING: 3 threads for alignment length 14 will slow down analysis
+839  TVM+G4        524.391      16  1080.782     1082.566     1141.175
+WARNING: 3 threads for alignment length 14 will slow down analysis
+859  TVM+F         523.732      18  1083.465     1085.722     1151.407
+WARNING: 3 threads for alignment length 14 will slow down analysis
+860  TVM+F+I       523.732      19  1085.465     1087.981     1157.181
+WARNING: 3 threads for alignment length 14 will slow down analysis
+861  TVM+F+G4      523.732      19  1085.465     1087.981     1157.181
+WARNING: 3 threads for alignment length 14 will slow down analysis
+881  SYM           523.921      16  1079.842     1081.626     1140.235
+WARNING: 3 threads for alignment length 14 will slow down analysis
+882  SYM+I         523.921      17  1081.842     1083.855     1146.010
+WARNING: 3 threads for alignment length 14 will slow down analysis
+883  SYM+G4        523.921      17  1081.843     1083.856     1146.010
+WARNING: 3 threads for alignment length 14 will slow down analysis
+903  SYM           523.921      16  1079.842     1081.626     1140.235
+WARNING: 3 threads for alignment length 14 will slow down analysis
+904  SYM+I         523.921      17  1081.842     1083.855     1146.010
+WARNING: 3 threads for alignment length 14 will slow down analysis
+905  SYM+G4        523.921      17  1081.843     1083.856     1146.010
+WARNING: 3 threads for alignment length 14 will slow down analysis
+925  GTR           523.921      16  1079.842     1081.626     1140.235
+WARNING: 3 threads for alignment length 14 will slow down analysis
+926  GTR+I         523.921      17  1081.842     1083.855     1146.009
+WARNING: 3 threads for alignment length 14 will slow down analysis
+927  GTR+G4        523.921      17  1081.842     1083.855     1146.010
+WARNING: 3 threads for alignment length 14 will slow down analysis
+947  GTR+F         523.308      19  1084.615     1087.132     1156.332
+WARNING: 3 threads for alignment length 14 will slow down analysis
+948  GTR+F+I       523.308      20  1086.615     1089.406     1162.106
+WARNING: 3 threads for alignment length 14 will slow down analysis
+949  GTR+F+G4      523.308      20  1086.615     1089.406     1162.106
+Akaike Information Criterion:           JC
+Corrected Akaike Information Criterion: JC
+Bayesian Information Criterion:         JC
+Best-fit model: JC chosen according to BIC
+
+All model information printed to trees/IGKV1-8_03_IGKJ1_01_aligned/IGKV1-8_03_IGKJ1_01_aligned.model.gz
+CPU time for ModelFinder: 53.943 seconds (0h:0m:53s)
+Wall-clock time for ModelFinder: 49.679 seconds (0h:0m:49s)
+Generating 1000 samples for ultrafast bootstrap (seed: 816090)...
+WARNING: 3 threads for alignment length 14 will slow down analysis
+
+NOTE: 0 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -525.772
+Optimal log-likelihood: -525.771
+Rate parameters:  A-C: 1.00000  A-G: 1.00000  A-T: 1.00000  C-G: 1.00000  C-T: 1.00000  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Parameters optimization took 1 rounds (0.001 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.000175953 secs
+Computing ML distances took 0.001718 sec (of wall-clock time) 0.001942 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000103951 secs using 335.7% CPU
+Constructing RapidNJ tree: done in 0.000221968 secs using 182.9% CPU
+Computing RapidNJ tree took 0.001694 sec (of wall-clock time) 0.004011 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -525.774
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.008 second
+Computing log-likelihood of 81 initial trees ... 0.004 seconds
+Current best score: -525.771
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -525.771
+Iteration 10 / LogL: -525.771 / Time: 0h:0m:49s
+Iteration 20 / LogL: -525.771 / Time: 0h:0m:49s
+Finish initializing candidate tree set (11)
+Current best tree score: -525.771 / CPU time: 0.031
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -525.771 / Time: 0h:0m:49s (0h:0m:0s left)
+Iteration 40 / LogL: -525.773 / Time: 0h:0m:49s (0h:0m:0s left)
+Iteration 50 / LogL: -525.771 / Time: 0h:0m:49s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.298
+Iteration 60 / LogL: -525.772 / Time: 0h:0m:49s (0h:0m:0s left)
+Iteration 70 / LogL: -525.771 / Time: 0h:0m:49s (0h:0m:0s left)
+Iteration 80 / LogL: -525.771 / Time: 0h:0m:49s (0h:0m:0s left)
+Iteration 90 / LogL: -525.771 / Time: 0h:0m:49s (0h:0m:0s left)
+Iteration 100 / LogL: -525.774 / Time: 0h:0m:49s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.594
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.908
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 110 / LogL: -525.772 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 120 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 130 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 140 / LogL: -525.772 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 150 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.594
+Iteration 160 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 170 / LogL: -525.772 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 180 / LogL: -525.773 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 190 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 200 / LogL: -525.772 / Time: 0h:0m:50s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.594
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.867
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 210 / LogL: -525.772 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 220 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 230 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 240 / LogL: -525.772 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 250 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.298
+Iteration 260 / LogL: -525.772 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 270 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 280 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 290 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 300 / LogL: -525.772 / Time: 0h:0m:50s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.594
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.823
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 310 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 320 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 330 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 340 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 350 / LogL: -525.772 / Time: 0h:0m:50s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.594
+Iteration 360 / LogL: -525.772 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 370 / LogL: -525.772 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 380 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 390 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 400 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.594
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.907
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 410 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 420 / LogL: -525.772 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 430 / LogL: -525.771 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 440 / LogL: -525.772 / Time: 0h:0m:50s (0h:0m:0s left)
+Iteration 450 / LogL: -525.773 / Time: 0h:0m:50s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.594
+Iteration 460 / LogL: -525.772 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 470 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 480 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 490 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 500 / LogL: -525.772 / Time: 0h:0m:51s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.594
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.913
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 510 / LogL: -525.773 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 520 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 530 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 540 / LogL: -525.773 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 550 / LogL: -525.772 / Time: 0h:0m:51s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.594
+Iteration 560 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 570 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 580 / LogL: -525.772 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 590 / LogL: -525.772 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 600 / LogL: -525.773 / Time: 0h:0m:51s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.594
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.932
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 610 / LogL: -525.774 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 620 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 630 / LogL: -525.772 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 640 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 650 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.594
+Iteration 660 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 670 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 680 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 690 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 700 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.594
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.960
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 710 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 720 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 730 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 740 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 750 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.298
+Iteration 760 / LogL: -525.771 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 770 / LogL: -525.772 / Time: 0h:0m:51s (0h:0m:0s left)
+Iteration 780 / LogL: -525.772 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 790 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 800 / LogL: -525.772 / Time: 0h:0m:52s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.298
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.868
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 810 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 820 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 830 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 840 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 850 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.594
+Iteration 860 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 870 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 880 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 890 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 900 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.594
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.956
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 910 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 920 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 930 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 940 / LogL: -525.773 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 950 / LogL: -525.772 / Time: 0h:0m:52s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.594
+Iteration 960 / LogL: -525.772 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 970 / LogL: -525.772 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 980 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 990 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Iteration 1000 / LogL: -525.771 / Time: 0h:0m:52s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -539.298
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.951
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+WARNING: bootstrap analysis did not converge. You should rerun with higher number of iterations (-nm option)
+TREE SEARCH COMPLETED AFTER 1001 ITERATIONS / Time: 0h:0m:52s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -525.771
+Optimal log-likelihood: -525.771
+Rate parameters:  A-C: 1.00000  A-G: 1.00000  A-T: 1.00000  C-G: 1.00000  C-T: 1.00000  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Parameters optimization took 1 rounds (0.002 sec)
+BEST SCORE FOUND : -525.771
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.002 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file trees/IGKV1-8_03_IGKJ1_01_aligned/IGKV1-8_03_IGKJ1_01_aligned.splits.nex
+Total tree length: 0.038
+
+Total number of iterations: 1001
+CPU time used for tree search: 8.827 sec (0h:0m:8s)
+Wall-clock time used for tree search: 2.974 sec (0h:0m:2s)
+Total CPU time used: 63.092 sec (0h:1m:3s)
+Total wall-clock time used: 52.787 sec (0h:0m:52s)
+
+Computing bootstrap consensus tree...
+Reading input file trees/IGKV1-8_03_IGKJ1_01_aligned/IGKV1-8_03_IGKJ1_01_aligned.splits.nex...
+7 taxa and 43 splits.
+Consensus tree written to trees/IGKV1-8_03_IGKJ1_01_aligned/IGKV1-8_03_IGKJ1_01_aligned.contree
+Reading input trees file trees/IGKV1-8_03_IGKJ1_01_aligned/IGKV1-8_03_IGKJ1_01_aligned.contree
+Log-likelihood of consensus tree: -525.774
+
+Analysis results written to: 
+  IQ-TREE report:                trees/IGKV1-8_03_IGKJ1_01_aligned/IGKV1-8_03_IGKJ1_01_aligned.iqtree
+  Maximum-likelihood tree:       trees/IGKV1-8_03_IGKJ1_01_aligned/IGKV1-8_03_IGKJ1_01_aligned.treefile
+  Likelihood distances:          trees/IGKV1-8_03_IGKJ1_01_aligned/IGKV1-8_03_IGKJ1_01_aligned.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          trees/IGKV1-8_03_IGKJ1_01_aligned/IGKV1-8_03_IGKJ1_01_aligned.splits.nex
+  Consensus tree:                trees/IGKV1-8_03_IGKJ1_01_aligned/IGKV1-8_03_IGKJ1_01_aligned.contree
+  Screen log file:               trees/IGKV1-8_03_IGKJ1_01_aligned/IGKV1-8_03_IGKJ1_01_aligned.log
+
+Date and Time: Sat Jul 11 11:33:24 2026
