@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-INPUT_DIR="aligned_sequences"
+INPUT_DIR="${1:-aligned_sequences}"
 OUTPUT_DIR="trees"
 CONDA_ENV="trees_building_env"
 

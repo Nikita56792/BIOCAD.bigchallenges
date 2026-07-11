@@ -9,14 +9,16 @@
 ## Использование
 
 ```bash
-./build_trees.sh
+./build_trees.sh                     # папка по умолчанию: aligned_sequences
+./build_trees.sh aligned_sequences   # явно указать папку с FASTA
+./build_trees.sh /путь/до/файлов     # любой другой путь
 ```
 
-Скрипт сам создаст conda-окружение `trees_building_env`, установит `iqtree` и запустит его для всех `.fa/.fasta/.fas/.aln` файлов из папки `aligned_sequences/`.
+Скрипт сам создаст conda-окружение `trees_building_env`, установит `iqtree` и запустит его для всех `.fa/.fasta/.fas/.aln` файлов из указанной папки.
 
 ## Что делает
 
-- Читает каждый FASTA-файл из `aligned_sequences/`
+- Читает каждый FASTA-файл из указанной директории
 - Запускает IQ-TREE с параметрами:
 
   ```
